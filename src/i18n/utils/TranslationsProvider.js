@@ -1,28 +1,31 @@
 'use client';
-import React, { useEffect, useState } from 'react';
-import { I18nextProvider } from 'react-i18next';
-import initTranslations from '@/i18n/utils/i18n';
+import React, { useState } from 'react';
+import { createInstance } from 'i18next';
+import { I18nextProvider, initReactI18next } from 'react-i18next';
+import i18nConfig from '../../../i18nConfig';
 
 export default function TranslationsProvider({
   children,
   locale,
   namespaces,
-  i18n: serverI18n,
   resources,
 }) {
-  const [i18nInstance, setI18nInstance] = useState(serverI18n || null);
+  const [i18nInstance] = useState(() => {
+    const instance = createInstance();
+    instance.use(initReactI18next).init({
+      lng: locale,
+      resources,
+      fallbackLng: i18nConfig.defaultLocale,
+      supportedLngs: i18nConfig.locales,
+      defaultNS: namespaces[0],
+      fallbackNS: namespaces[0],
+      ns: namespaces,
+      interpolation: { escapeValue: false },
 
-  useEffect(() => {
-    if (!serverI18n) {
-      initTranslations(locale, namespaces, undefined, resources).then(
-        ({ i18n }) => {
-          setI18nInstance(i18n);
-        }
-      );
-    }
-  }, [locale, serverI18n, resources, namespaces]);
-
-  if (!i18nInstance) return null;
+      initImmediate: false,
+    });
+    return instance;
+  });
 
   return <I18nextProvider i18n={i18nInstance}>{children}</I18nextProvider>;
 }
