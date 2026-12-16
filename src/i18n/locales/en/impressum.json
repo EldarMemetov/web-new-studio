@@ -1,5 +1,6 @@
 {
-  "title": "Legal Notice",
+  "title": "Imprint",
+  "creditIntro": "Created with the kind support of Dieter macht den Datenschutz",
   "credit": "\"Dieter macht den Datenschutz\" is a product of simply Legal GmbH, Burkarderstr. 36, D-97082 Würzburg. All rights reserved 2026.",
   "sections": {
     "provider": {
@@ -12,33 +13,35 @@
       "country": "Germany"
     },
     "contact": {
-      "title": "Contact",
+      "title": "Contact us",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
       "email": "qvrix.studio@gmail.com",
       "phone": "+49 176 21139129"
     },
     "media": {
-      "title": "Information on Audiovisual Media Services",
-      "country": "Country of establishment: Germany",
-      "authority": "Regulatory and supervisory authority: Medienanstalt Hessen"
+      "title": "Information on audiovisual media services",
+      "country": "Country of domicile: Germany",
+      "authority": "Regulatory and supervisory authority: Media Authority Hesse"
     },
     "responsibility": {
       "title": "Disclaimer",
-      "text": "We are responsible for the content of our websites in accordance with the general laws. All content is created with due care and to the best of our knowledge. Insofar as we refer to third-party websites via hyperlinks on our websites, we cannot guarantee the continued accuracy, correctness and completeness of the linked content, as this content lies outside our area of responsibility and we have no influence on its future design. If, in your opinion, any content violates applicable law or is inappropriate, please let us know.",
-      "law": "The legal notices on this page as well as all questions and disputes related to the design of this website are subject to the law of the Federal Republic of Germany."
+      "text": "We are responsible for the content of our website in accordance with applicable laws. All content is created with due care and to the best of our knowledge. To the extent that we provide hyperlinks to third-party websites on our website, we cannot guarantee that the linked content will remain up-to-date, accurate, or complete, as this content falls outside our area of responsibility and we have no influence over its future design. If, in your opinion, any content violates applicable law or is inappropriate, please notify us.",
+      "law": "The legal information on this page as well as all questions and disputes in connection with the design of this website are subject to the law of the Federal Republic of Germany."
     },
     "privacy": {
-      "title": "Privacy Notice",
-      "text": "You can find our privacy policy at:",
+      "title": "Data protection notice",
+      "text": "You can find our Privacy Policy at:",
       "url": "https://qvrix.com/de/privacy-policy"
     },
     "copyright": {
-      "title": "Copyright Notice",
-      "text": "The texts, images, photos, videos or graphics on our website are generally protected by copyright. Any unauthorized use (in particular the reproduction, editing or distribution) of these copyright-protected contents is therefore prohibited. If you intend to use this content or parts of it, please contact us in advance using the details provided above. Insofar as we are not the holder of the required copyright usage rights ourselves, we will endeavour to arrange contact with the rights holder."
+      "title": "Copyright notice",
+      "text": "The texts, images, photos, videos or graphics on our website are generally protected by copyright. Any unauthorized use (in particular the reproduction, editing or distribution) of this copyright-protected content is therefore prohibited. If you intend to use this content or parts thereof, please contact us in advance using the details above. If we are not ourselves the owner of the required copyright usage rights, we will endeavor to arrange contact with the entitled party."
     },
     "social": {
-      "title": "Social Media Profiles",
+      "title": "Social media profiles",
       "intro": "This legal notice also applies to the following social media profiles:",
-      "instagramUrl": "https://www.instagram.com/videofilmer_frankfurt"
+      "instagramUrl": "https://www.instagram.com/qvrix_studio"
     }
   }
 }

@@ -89,7 +89,7 @@
                   "Wir nutzen für die Bereitstellung und Optimierung von Bildern und Videos auf unserer Website die Dienste von Cloudinary, einer cloudbasierten Media-Management-Plattform der Cloudinary Ltd., 6201 America Center Dr., Suite 220, San Jose, CA 95002, USA, beziehungsweise für die DSGVO: 30 Old Bailey, London, United Kingdom, EC4M 7AU.",
                   "Cloudinary stellt Funktionen zur Speicherung, Verarbeitung, Transformation und globalen Auslieferung von Mediendateien bereit, etwa zur Bildoptimierung, zur schnellen Bereitstellung multimedialer Inhalte über ein weltweit verteiltes Content Delivery Network (CDN) und zur automatisierten Verwaltung von Mediendateien. Dabei werden insbesondere IP-Adresse, Browser- und Geräteinformationen, Zugriffsdaten, Nutzungs- und Serviceaktivitäten sowie ggf. Metadaten der hochgeladenen Inhalte verarbeitet; auch von Nutzenden bereitgestellte Mediendateien können personenbezogene Daten enthalten.",
                   "Zweck der Verarbeitung ist die sichere, performante und skalierbare Bereitstellung multimedialer Website-Inhalte. Rechtsgrundlagen der Verarbeitung sind Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an optimierter Auslieferung und Verwaltung von Medieninhalten) sowie ggf. Art. 6 Abs. 1 lit. b DSGVO, wenn die Verarbeitung zur Vertragserfüllung erforderlich ist.",
-                  "Cloudinary kann im Rahmen der Dienstebereitstellung Cookies und ähnliche Technologien einsetzen, wobei sich diese vorrangig auf technische und sicherheitsrelevante Zwecke beziehen. Personenbezogene Daten können an Server in Drittländer, insbesondere die USA, übermittelt werden; dabei verwendet Cloudinary im Regelfall EU-Standardvertragsklauseln gemäß Art. 46 DSGVO und ist Teilnehmer am EU-U.S. Data Privacy Framework als zusätzliche Garantie für ein angemessenes Datenschutzniveau.",
+                  "Cloudinary kann im Rahmen der Dienstebereitstellung Cookies und ähnliche Technologien einsetzen, wobei sich diese vorrangig auf technische und sicherheitsrelevante Zwecke beziehen; eine genaue Einordnung nach Cookie-Kategorien und entsprechende Rechtsgrundlagen sind anhand öffentlicher Erklärungen von Cloudinary derzeit nicht abschließend belegbar. Personenbezogene Daten können an Server in Drittländer, insbesondere die USA, übermittelt werden; dabei verwendet Cloudinary im Regelfall EU-Standardvertragsklauseln gemäß Art. 46 DSGVO und ist Teilnehmer am EU-U.S. Data Privacy Framework als zusätzliche Garantie für ein angemessenes Datenschutzniveau.",
                   "Daten werden gelöscht, sobald der jeweilige Verarbeitungszweck entfällt oder auf entsprechende Anforderung, es sei denn, gesetzliche Aufbewahrungsfristen stehen entgegen. Weitere Informationen finden sich unter: https://cloudinary.com/privacy"
                 ]
               }
@@ -107,6 +107,13 @@
               "d) Die Verarbeitung ist erforderlich, um lebenswichtige Interessen der betroffenen Person oder einer anderen natürlichen Person zu schützen;",
               "e) Die Verarbeitung ist für die Wahrnehmung einer Aufgabe erforderlich, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen wurde;",
               "f) Die Verarbeitung ist zur Wahrung der berechtigten Interessen des Verantwortlichen oder eines Dritten erforderlich, sofern nicht die Interessen oder Grundrechte und Grundfreiheiten der betroffenen Person, die den Schutz personenbezogener Daten erfordern, überwiegen, insbesondere dann, wenn es sich bei der betroffenen Person um ein Kind handelt."
+            ],
+            "subsections": [
+              {
+                "paragraphs": [
+                  "In den folgenden Abschnitten werden wir Dir die konkrete Rechtsgrundlage zu der jeweiligen Verarbeitung nennen."
+                ]
+              }
             ]
           }
         ]
@@ -193,16 +200,21 @@
                     ]
                   },
                   {
-                    "title": "c) Kontaktformular — Resend",
-                    "paragraphs": [
-                      "Wir nutzen auf dieser Website Resend zur Verarbeitung und Übermittlung von Kontaktformularnachrichten, einen E-Mail-API-Dienst der Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA, der unter der Domain resend.com betrieben wird.",
-                      "Resend ist eine entwicklerorientierte E-Mail-Versandplattform, die es Website-Betreibenden ermöglicht, transaktionale E-Mails zuverlässig über eine REST-API oder SMTP-Integration zu versenden. Im Kontext des Kontaktformulars dieser Website übernimmt Resend die technische Zustellung der eingehenden Kontaktanfragen an die hinterlegte E-Mail-Adresse des Website-Betreibers. Darüber hinaus stellt Resend detaillierte Versandprotokolle sowie Ereignisdaten (z. B. Zustellung, Bounce) bereit.",
-                      "Im Rahmen der Nutzung von Resend zur Verarbeitung von Kontaktformulareinsendungen werden folgende personenbezogene Daten verarbeitet: Name, E-Mail-Adresse sowie alle weiteren im Kontaktformular eingegebenen Daten (z. B. Nachrichteninhalt, Telefonnummer), IP-Adresse der anfragenden Person, Zeitstempel der Übermittlung sowie technische Metadaten des E-Mail-Versands (z. B. Zustellstatus, Bounce-Informationen).",
-                      "Zweck der Datenverarbeitung ist die technisch zuverlässige Zustellung von Kontaktanfragen an den Website-Betreiber sowie die Sicherstellung der Nachvollziehbarkeit des E-Mail-Versands durch Versandprotokolle. Rechtsgrundlage für die Datenverarbeitung ist Art. 6 Abs. 1 lit. b DSGVO, soweit die Kontaktaufnahme im Rahmen vorvertraglicher oder vertraglicher Maßnahmen erfolgt, sowie Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse des Website-Betreibers an einer zuverlässigen technischen Zustellung von Kontaktanfragen).",
-                      "Die Datenverarbeitung erfolgt im Rahmen eines Auftragsverarbeitungsvertrages (Data Processing Addendum, DPA) gemäß Art. 28 DSGVO. Resend setzt im Rahmen der reinen Kontaktformularverarbeitung keine Cookies auf den Endgeräten von Websitebesuchenden.",
-                      "Es findet eine Datenübermittlung in ein Drittland statt. Resend speichert und verarbeitet Kundendaten nach eigenen Angaben in den USA. Bei der Datenübermittlung in die USA greifen die Standardvertragsklauseln (SCC) der EU-Kommission gemäß Art. 46 Abs. 2 lit. c DSGVO als geeignete Garantie, die im Data Processing Addendum (DPA) von Resend verankert sind.",
-                      "Die im Rahmen der Kontaktformularübermittlung verarbeiteten Daten werden nach Bearbeitung der Anfrage gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Versandprotokolle werden nach eigenen Angaben von Resend für einen Zeitraum von sieben Tagen aufbewahrt und anschließend automatisch gelöscht.",
-                      "Weitere Informationen zur Datenverarbeitung sind abrufbar unter: https://resend.com/legal/privacy-policy"
+                    "title": "c) Kontaktformular",
+                    "subsections": [
+                      {
+                        "title": "Resend",
+                        "paragraphs": [
+                          "Wir nutzen auf dieser Website Resend zur Verarbeitung und Übermittlung von Kontaktformularnachrichten, einen E-Mail-API-Dienst der Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA, der unter der Domain resend.com betrieben wird.",
+                          "Resend ist eine entwicklerorientierte E-Mail-Versandplattform, die es Website-Betreibenden ermöglicht, transaktionale E-Mails zuverlässig über eine REST-API oder SMTP-Integration zu versenden. Im Kontext des Kontaktformulars dieser Website übernimmt Resend die technische Zustellung der eingehenden Kontaktanfragen an die hinterlegte E-Mail-Adresse des Website-Betreibers. Darüber hinaus stellt Resend detaillierte Versandprotokolle sowie Ereignisdaten (z. B. Zustellung, Bounce) bereit.",
+                          "Im Rahmen der Nutzung von Resend zur Verarbeitung von Kontaktformulareinsendungen werden folgende personenbezogene Daten verarbeitet: Name, E-Mail-Adresse sowie alle weiteren im Kontaktformular eingegebenen Daten (z. B. Nachrichteninhalt, Telefonnummer), IP-Adresse der anfragenden Person, Zeitstempel der Übermittlung sowie technische Metadaten des E-Mail-Versands (z. B. Zustellstatus, Bounce-Informationen).",
+                          "Zweck der Datenverarbeitung ist die technisch zuverlässige Zustellung von Kontaktanfragen an den Website-Betreiber sowie die Sicherstellung der Nachvollziehbarkeit des E-Mail-Versands durch Versandprotokolle. Rechtsgrundlage für die Datenverarbeitung ist Art. 6 Abs. 1 lit. b DSGVO, soweit die Kontaktaufnahme im Rahmen vorvertraglicher oder vertraglicher Maßnahmen erfolgt, sowie Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse des Website-Betreibers an einer zuverlässigen technischen Zustellung von Kontaktanfragen).",
+                          "Die Datenverarbeitung erfolgt im Rahmen eines Auftragsverarbeitungsvertrages (Data Processing Addendum, DPA) gemäß Art. 28 DSGVO. Resend setzt im Rahmen der reinen Kontaktformularverarbeitung keine Cookies auf den Endgeräten von Websitebesuchenden.",
+                          "Es findet eine Datenübermittlung in ein Drittland statt. Resend speichert und verarbeitet Kundendaten nach eigenen Angaben in den USA. Bei der Datenübermittlung in die USA greifen die Standardvertragsklauseln (SCC) der EU-Kommission gemäß Art. 46 Abs. 2 lit. c DSGVO als geeignete Garantie, die im Data Processing Addendum (DPA) von Resend verankert sind.",
+                          "Die im Rahmen der Kontaktformularübermittlung verarbeiteten Daten werden nach Bearbeitung der Anfrage gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Versandprotokolle werden nach eigenen Angaben von Resend für einen Zeitraum von sieben Tagen aufbewahrt und anschließend automatisch gelöscht.",
+                          "Weitere Informationen zur Datenverarbeitung sind abrufbar unter: https://resend.com/legal/privacy-policy"
+                        ]
+                      }
                     ]
                   }
                 ]
@@ -215,7 +227,7 @@
               {
                 "title": "Resend",
                 "paragraphs": [
-                  "Auf dieser Website wird der E-Mail-Versanddienst Resend genutzt, bereitgestellt von Resend, Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA.",
+                  "Auf dieser Website wird der E-Mail-Versanddienst Resend genutzt, bereitgestellt von Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA.",
                   "Der Dienst ermöglicht den Versand von transaktionalen E-Mails, wie beispielsweise Bestellbestätigungen, Passwort-Resets, Benachrichtigungen sowie – je nach Konfiguration – auch Marketing-E-Mails. Zusätzlich stellt Resend Funktionen zur Analyse von E-Mail-Ereignissen wie Zustellung, Öffnungen, Klicks, Bounces und Beschwerden bereit.",
                   "Dabei werden typischerweise die E-Mail-Adressen von Absendenden und Empfangenden, Inhalte der E-Mails (einschließlich Betreff, Text und eventueller Anhänge), Metadaten wie Zeitstempel und IDs, Informationen zu E-Mail-Ereignissen (z. B. Öffnungen, Klicks, Bounces), IP-Adressen der Empfänger, Angaben zu verwendeten Geräten und Browsern sowie – bei Kontoinhabenden – Name und Postadresse verarbeitet. Ebenfalls können technisch erforderliche Nutzungsdaten sowie Cookie- und Trackingdaten erhoben werden.",
                   "Die Datenverarbeitung erfolgt zur Bereitstellung und Zustellung von E-Mails, zur Verwaltung von E-Mail-Kommunikation, zur betrugssicheren Zustellung, Analyse und Administration der E-Mail-Nutzung sowie – bei Einsatz für Marketing-Zwecke – zur Direktwerbung.",
@@ -252,18 +264,22 @@
                   {
                     "title": "Insights",
                     "paragraphs": [
-                      "Wie in der Meta-Datenschutzrichtlinie unter „Wie verwenden wir Ihre Informationen?“ (https://privacycenter.instagram.com/policy/) erläutert, erhebt und verwendet Meta Informationen auch, um Analysedienste, sogenannte Insights, für Seitenbetreiber bereitzustellen. Dies gilt auch für unser Instagram-Profil.",
-                      "Bei den Insights handelt es sich um zusammengefasste Statistiken, die anhand bestimmter Interaktionen der Besuchenden mit Seiten und den mit ihnen verbundenen Inhalten erstellt und von den Meta-Servern protokolliert werden. Meta stellt uns zusammengefasste Berichte und Einblicke zur Verfügung, die uns darüber Aufschluss geben, wie gut unsere Inhalte, Features, Produkte und Dienste abschneiden. Dabei erhalten wir keinen Zugriff auf personenbezogene Daten, sondern nur auf die zusammengefassten Berichte.",
-                      "Die Verarbeitung basiert auf unserem berechtigten Interesse nach Art. 6 Abs. 1 S. 1 lit. f DSGVO. Bei der Verarbeitung personenbezogener Daten im Zuge der sogenannten Insights erfolgt die Verarbeitung in gemeinsamer Verantwortlichkeit mit Meta gem. Art. 26 Abs. 1 DSGVO.",
-                      "Die vollständige Datenschutzrichtlinie von Instagram: https://privacycenter.instagram.com/policy/"
+                      "Wie in der Meta-Datenschutzrichtlinie unter „Wie verwenden wir Ihre Informationen?“ (https://privacycenter.instagram.com/policy/?entry_point=ig_help_center_data_policy_redirect) erläutert, erhebt und verwendet Meta Informationen auch, um Analysedienste, sogenannte Insights, für Seitenbetreiber bereitzustellen. Dies gilt auch für unser Instagram-Profil.",
+                      "Bei den Insights handelt es sich um zusammengefasste Statistiken, die anhand bestimmter Interaktionen der Besuchenden mit Seiten und den mit ihnen verbundenen Inhalten erstellt und von den Meta-Servern protokolliert werden. Hierzu zählen unter anderem folgende Informationen: – wie viele Menschen sehen unsere Produkte, Dienste oder Inhalte, wie u. a. Beiträge, Videos, Instagram-Seiten, Inserate, Shops und Werbeanzeigen (wenn die Werbung auf Meta-Produkten gezeigt wird) und interagieren mit ihnen; – Wie interagieren Personen mit unseren Inhalten, Websites, Apps und Diensten; – Welche Personengruppe interagiert mit unseren Inhalten bzw. welche Personengruppe nutzt unsere Dienste.",
+                      "Meta stellt uns zusammengefasste Berichte und Einblicke zur Verfügung, die uns darüber Aufschluss geben, wie gut unsere Inhalte, Features, Produkte und Dienste abschneiden. Dabei erhalten wir keinen Zugriff auf personenbezogene Daten, sondern nur auf die zusammengefassten Berichte. Für die Auswertung der Reichweite können wir Einstellungen vornehmen bzw. entsprechende Filter hinsichtlich der Auswahl eines Zeitraums, der Betrachtung eines bestimmten Beitrags sowie der demografischen Gruppierungen setzen. Diese Daten sind anonymisiert. Rückschlüsse auf bestimmte Personen sind uns dabei nicht möglich.",
+                      "Die Verarbeitung dieser Daten dient dem Zweck der Analyse unserer Reichweite und der Anpassung unserer Inhalte und Anzeigen an die Nutzerinteressen, damit Besuchende einen größtmöglichen Nutzen daraus ziehen können. Anhand der Auswertungen dieser Daten können wir erkennen, wie unser Content, unser Profil und unsere Werbung konsumiert werden. Damit können wir zielgruppengerechten Content schaffen und Werbung schalten, um unser Unternehmen und unsere Leistungen besser zu vermarkten.",
+                      "Die Verarbeitung basiert auf unserem berechtigten Interesse nach Art. 6 Abs. 1 S. 1 lit. f DSGVO. Bei der Verarbeitung personenbezogener Daten im Zuge der sogenannten Insights erfolgt die Verarbeitung in gemeinsamer Verantwortlichkeit mit Meta gem. Art. 26 Abs. 1 DSGVO. Hierzu haben wir eine entsprechende Vereinbarung mit Meta getroffen, die unter https://www.facebook.com/legal/terms/page_controller_addendum eingesehen werden kann.",
+                      "Die Kontaktdaten von Meta lauten: Online-Kontakt: https://www.facebook.com/help/contact/1650115808681298 Postalisch: Meta Platforms Ireland Limited, ATTN: Privacy Operations, Merrion Road, Dublin 4, D04 X2K5, Irland. Für Instagram können Sie unter folgendem Link mit dem Datenschutzbeauftragten Kontakt aufnehmen: https://www.facebook.com/help/contact/540977946302970",
+                      "Weitere Informationen über die Insights: https://de-de.facebook.com/help/pages/insights",
+                      "Die vollständige Datenschutzrichtlinie von Instagram: https://privacycenter.instagram.com/policy/?entry_point=ig_help_center_data_policy_redirect"
                     ]
                   },
                   {
                     "title": "Verarbeitung personenbezogener Daten und Cookies durch Meta",
                     "paragraphs": [
-                      "Beim Zugriff auf eine Instagram-Seite wird die dem Endgerät zugeteilte IP-Adresse an Meta übermittelt. Nach Auskunft von Meta wird diese IP-Adresse anonymisiert (bei \"deutschen\" IP-Adressen). Meta speichert darüber hinaus Informationen über die Endgeräte seiner Nutzenden; gegebenenfalls ist Meta damit eine Zuordnung von IP-Adressen zu einzelnen Nutzenden möglich.",
-                      "Wenn Sie als Nutzende aktuell bei Instagram angemeldet sind, befindet sich auf dem Endgerät ein Cookie mit der Instagram-Kennung. Dadurch ist Meta in der Lage nachzuvollziehen, wer diese Seite aufgesucht und genutzt hat. Über in Websites eingebundene Meta-Buttons ist es Meta möglich, Ihre Besuche auf diesen Websites zu erfassen und Ihrem Instagram-Profil zuzuordnen.",
-                      "Nähere Informationen: https://privacycenter.instagram.com/policy/"
+                      "Beim Zugriff auf eine Instagram-Seite wird die dem Endgerät zugeteilte IP-Adresse an Meta übermittelt. Nach Auskunft von Meta wird diese IP-Adresse anonymisiert (bei \"deutschen\" IP-Adressen). Meta speichert darüber hinaus Informationen über die Endgeräte seiner Nutzenden (z.B. im Rahmen der Funktion „Anmeldebenachrichtigung“); gegebenenfalls ist Meta damit eine Zuordnung von IP-Adressen zu einzelnen Nutzenden möglich.",
+                      "Wenn Sie als Nutzende aktuell bei Instagram angemeldet sind, befindet sich auf dem Endgerät ein Cookie mit der Instagram-Kennung. Dadurch ist Meta in der Lage nachzuvollziehen, wer diese Seite aufgesucht und genutzt hat. Über in Websites eingebundene Meta-Buttons ist es Meta möglich, Ihre Besuche auf diesen Websites zu erfassen und Ihrem Instagram-Profil zuzuordnen. Anhand dieser Daten können Inhalte oder Werbung persönlich zugeschnitten angeboten werden.",
+                      "Nähere Informationen: https://privacycenter.instagram.com/policy/?entry_point=ig_help_center_data_policy_redirect"
                     ]
                   }
                 ]
@@ -277,15 +293,18 @@
                   {
                     "title": "Interaktion mit unserem Unternehmensprofil",
                     "paragraphs": [
-                      "Bei dem Besuch unseres LinkedIn-Profils und der Interaktion darüber mit uns verarbeiten wir personenbezogene Daten. Einerseits die öffentlich zur Verfügung gestellten Daten auf dem Profil. Andererseits auch die personenbezogenen Daten, die in Posts, Kommentaren oder direkten Nachrichten an uns enthalten sind.",
-                      "Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO. Es liegt in unserem berechtigten Interesse, relevante und interessante Inhalte zur Verfügung zu stellen und die Nutzung und Funktionalität unseres LinkedIn-Profils zu ermöglichen."
+                      "Bei dem Besuch unseres LinkedIn-Profils und der Interaktion darüber mit uns verarbeiten wir personenbezogene Daten. Einerseits die öffentlich zur Verfügung gestellten Daten auf dem Profil. Andererseits auch die personenbezogenen Daten, die in Posts, Kommentaren oder direkten Nachrichten an uns enthalten sind. Durch Interaktionen wie Liken oder Teilen können wir das Nutzerprofil mit den öffentlichen Informationen sehen.",
+                      "Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO. Es liegt in unserem berechtigten Interesse, relevante und interessante Inhalte zur Verfügung zu stellen und die Nutzung und Funktionalität unseres LinkedIn-Profils zu ermöglichen. Soweit eine Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist, basiert unsere Verarbeitung auf Art. 6 Abs. 1 lit. b DSGVO."
                     ]
                   },
                   {
                     "title": "Seiten-Insights",
                     "paragraphs": [
-                      "LinkedIn stellt uns zusammengefasste Statistiken und Einblicke (sogenannte Page-Insights) zur Verfügung, die uns darüber Aufschluss geben, wie Personen mit unserer Unternehmensseite interagieren. Page Insights, die uns von LinkedIn zur Verfügung gestellt werden, bestehen aus aggregierten Daten, wobei uns LinkedIn keine personenbezogenen Daten von Mitgliedern in Bezug auf Page Insights zur Verfügung stellt.",
-                      "Die Verarbeitung basiert auf unserem berechtigten Interesse nach Art. 6 Abs. 1 S. 1 lit. f DSGVO. Bei der Verarbeitung personenbezogener Daten im Zuge der sogenannten Page-Insights erfolgt die Verarbeitung in gemeinsamer Verantwortlichkeit mit LinkedIn gem. Art. 26 Abs. 1 DSGVO."
+                      "LinkedIn stellt uns zusammengefasste Statistiken und Einblicke (sogenannte Page-Insights) zur Verfügung, die uns darüber Aufschluss geben, wie Personen mit unserer Unternehmensseite interagieren. Wir erhalten unter anderem Informationen über die Anzahl der Profile, die unsere Beiträge aufrufen, kommentieren oder anderweitig damit interagieren, sowie zusammengefasste demografische und andere Informationen, die uns helfen, etwas über die Interaktion mit unserer Seite bzw. unserem LinkedIn-Profil zu erfahren. Page Insights, die uns von LinkedIn zur Verfügung gestellt werden, bestehen aus aggregierten Daten, wobei uns LinkedIn keine personenbezogenen Daten von Mitgliedern in Bezug auf Page Insights zur Verfügung stellt. Wir haben auch keine Möglichkeit, die Page Insights mit einzelnen Mitgliedern zu verknüpfen.",
+                      "Beim Schalten von Werbeanzeigen übermittelt LinkedIn uns Informationen über die Arten von Personen, die unsere Anzeigen sehen, und über den Erfolg unserer Anzeigen. Personenbezogene Daten werden dabei nur dann an uns weitergegeben, wenn diese Person in eine derartige Verarbeitung eingewilligt hat. Wir erhalten von LinkedIn auch Informationen, mit denen wir nachvollziehen können, welche unserer Anzeigen dazu geführt hat, dass ein Kauf getätigt oder eine Handlung durchgeführt wurde.",
+                      "Die Verarbeitung dieser Daten dient dem Zweck der Analyse unserer Reichweite und der Anpassung unserer Inhalte und Anzeigen an die Nutzerinteressen. Anhand der Auswertungen dieser Daten können wir erkennen, wie unser Content, unser Profil und unsere Werbung konsumiert werden. Damit können wir zielgruppengerechten Content schaffen und Werbung schalten, um unser Unternehmen und unsere Leistungen besser zu vermarkten.",
+                      "Die Verarbeitung basiert auf unserem berechtigten Interesse nach Art. 6 Abs. 1 S. 1 lit. f DSGVO. Bei der Verarbeitung personenbezogener Daten im Zuge der sogenannten Page-Insights erfolgt die Verarbeitung in gemeinsamer Verantwortlichkeit mit LinkedIn gem. Art. 26 Abs. 1 DSGVO. Hierzu haben wir eine entsprechende Vereinbarung mit LinkedIn getroffen, die unter https://legal.linkedin.com/pages-joint-controller-addendum eingesehen werden kann.",
+                      "Die Kontaktdaten von LinkedIn lauten: LinkedIn Ireland Unlimited Company, Wilton Place, Dublin 2, Ireland. Für LinkedIn können Sie unter folgendem Link mit dem Datenschutzbeauftragten Kontakt aufnehmen: https://www.linkedin.com/help/linkedin/ask/TSO-DPO"
                     ]
                   },
                   {
@@ -298,13 +317,28 @@
                 ]
               }
             ]
+          },
+          {
+            "title": "3.6 Drittinhalte",
+            "subsections": [
+              {
+                "title": "Cloudinary",
+                "paragraphs": [
+                  "Für die Bereitstellung von Bildern und Videos auf dieser Website wird der Dienst Cloudinary der Cloudinary Ltd., 20 Aharon Bart St., Building C, 4951448 Petah Tikva, Israel (Handelsregisternummer 514821933), genutzt. Cloudinary ist eine cloudbasierte Medienverwaltungsplattform, über die Bild- und Videodateien gespeichert, optimiert und in die Website eingebunden werden.",
+                  "Beim Aufruf einer Seite, die Cloudinary-Inhalte enthält, wird eine Verbindung zu den Servern des Anbieters aufgebaut. Dabei werden personenbezogene Daten der Websitebesuchenden verarbeitet, darunter IP-Adresse, Browsertyp und -version, Betriebssystem, Referrer-URL, Datum und Uhrzeit des Abrufs sowie die abgerufene Mediendatei. Bei der reinen Auslieferung von Medieninhalten werden keine Cookies gesetzt; beim Einsatz des Videoplayers können technisch notwendige Informationen im Endgerät gespeichert oder ausgelesen werden.",
+                  "Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer schnellen und zuverlässigen Bereitstellung von Bild- und Videoinhalten). Sofern eine entsprechende Einwilligung abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG, soweit die Einwilligung die Speicherung von Informationen im Endgerät der Websitebesuchenden oder den Zugriff darauf umfasst. Die Einwilligung ist jederzeit widerrufbar.",
+                  "Da Cloudinary Ltd. ihren Sitz in Israel hat, findet eine Übermittlung personenbezogener Daten in ein Drittland statt. Für Israel liegt ein Angemessenheitsbeschluss der EU-Kommission vor (Beschluss 2011/61/EU), sodass insoweit ein angemessenes Datenschutzniveau gewährleistet ist. Nach eigenen Angaben verarbeitet der Anbieter Daten darüber hinaus in der Europäischen Union, im Vereinigten Königreich, in den USA und in Singapur. Für die Übermittlung in die USA ist der Anbieter nach dem EU-US Data Privacy Framework zertifiziert; für Übermittlungen in weitere Drittländer ohne Angemessenheitsbeschluss dienen Standardvertragsklauseln (SCC) gemäß Art. 46 Abs. 2 lit. c DSGVO als Grundlage.",
+                  "Weitere Informationen sind der Datenschutzerklärung von Cloudinary zu entnehmen: https://cloudinary.com/privacy"
+                ]
+              }
+            ]
           }
         ]
       },
       {
         "title": "4. Das ist sonst noch wichtig",
         "paragraphs": [
-          "Zum Abschluss möchten wir Dich ausführlich und detailliert über Deine Rechte informieren und Dir mitteilen, wie Du über Veränderungen der datenschutzrechtlichen Anforderungen informiert werden wirst."
+          "Zum Abschluss möchten wir Dich ausführlich und detailliert über Deine Rechte informieren und Dir mitteilen, wie Du über Veränderungen der datenschutzrechtlichen Anforderungen informiert wirst."
         ],
         "subsections": [
           {
@@ -375,8 +409,7 @@
         "title": "5. Was ist, wenn morgen die DSGVO abgeschafft wird oder andere Veränderungen stattfinden?",
         "paragraphs": [
           "Der aktuelle Stand dieser Datenschutzerklärung ist 24.06.2026. Von Zeit zu Zeit ist es erforderlich, den Inhalt der Datenschutzerklärung anzupassen, um auf tatsächliche und rechtliche Veränderungen zu reagieren. Wir behalten uns daher vor, diese Datenschutzerklärung jederzeit zu ändern. Wir werden die geänderte Version an gleicher Stelle veröffentlichen und empfehlen Dir, die Datenschutzerklärung regelmäßig zu lesen.",
-          "Erstellt mit freundlicher Unterstützung von Dieter macht den Datenschutz.",
-          "\"Dieter macht den Datenschutz\" ist ein Produkt der simply Legal GmbH, Burkarderstr. 36, D-97082 Würzburg. All rights reserved 2026."
+          "Erstellt mit freundlicher Unterstützung von Dieter macht den Datenschutz"
         ]
       }
     ]

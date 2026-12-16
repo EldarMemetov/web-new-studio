@@ -62,12 +62,14 @@ export default function Impressum() {
   const renderContact = () => {
     const email = t('sections.contact.email');
     const phone = t('sections.contact.phone');
+    const emailLabel = t('sections.contact.emailLabel');
+    const phoneLabel = t('sections.contact.phoneLabel');
 
     return (
       <>
         {email && (
           <div className={s.field}>
-            <span className={s.fieldLabel}>E-Mail</span>
+            <span className={s.fieldLabel}>{emailLabel}</span>
             <a href={`mailto:${email}`} className={s.fieldLink}>
               {email}
             </a>
@@ -76,7 +78,7 @@ export default function Impressum() {
 
         {phone && (
           <div className={s.field}>
-            <span className={s.fieldLabel}>Tel.</span>
+            <span className={s.fieldLabel}>{phoneLabel}</span>
             <a
               href={`tel:${phone.replace(/\s+/g, '')}`}
               className={s.fieldLink}
@@ -156,6 +158,7 @@ export default function Impressum() {
     return renderTextFields(section.key, section.fields);
   };
 
+  const creditIntro = t('creditIntro');
   const credit = t('credit');
 
   return (
@@ -186,6 +189,7 @@ export default function Impressum() {
           ))}
         </div>
 
+        {creditIntro && <p className={s.credit}>{creditIntro}</p>}
         {credit && <p className={s.credit}>{credit}</p>}
       </Container>
     </section>
